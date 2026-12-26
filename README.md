@@ -1,4 +1,8 @@
-# FAMI Study Helper
+# FAMI HUST Skip Timer
+
+Extension Chrome bỏ qua đồng hồ đọc tài liệu trên fami.hust.edu.vn (sohoa, phòng học kiểm tra) — tự lật hết trang PDF, đưa thời gian đọc còn lại về 0 và mở phần làm bài.
+
+Từ khoá tìm kiếm: fami hust skip timer, bỏ qua thời gian đọc fami, skip đồng hồ đọc tài liệu HUST, fami sohoa extension, tự lật trang PDF fami, auto next fami hust.
 
 Extension Chrome (Manifest V3). Một lần bấm icon trên thanh công cụ:
 
@@ -10,7 +14,7 @@ Extension Chrome (Manifest V3). Một lần bấm icon trên thanh công cụ:
 
 1. Mở `chrome://extensions`
 2. Bật **Developer mode** (góc trên bên phải)
-3. Bấm **Load unpacked**, chọn thư mục `fami-study-helper`
+3. Bấm **Load unpacked**, chọn thư mục `fami-hust-skip-timer`
 4. Ghim icon ra thanh công cụ, mở tab fami rồi bấm icon
 
 Không cần reload tab: `chrome.scripting.executeScript` inject thẳng vào tab đang mở khi bấm. Nếu đã load bản cũ, bấm nút reload (vòng xoay) ở thẻ extension trong `chrome://extensions`.
